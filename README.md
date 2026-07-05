@@ -18,8 +18,8 @@ Dự án được xây dựng trên nền tảng Python với các thư viện c
 * **Ngôn ngữ:** `Python` 🐍
 * **Thư viện xử lý dữ liệu:** `pandas`, `numpy`
 * **Trực quan hóa dữ liệu:**
-* `matplotlib` & `seaborn`: Biểu đồ tĩnh và phân tích xu hướng.
-* `plotly`: Xây dựng phễu chuyển đổi (Funnel) tương tác đa chiều.
+  * `matplotlib` & `seaborn`: Biểu đồ tĩnh và phân tích xu hướng.
+  * `plotly`: Xây dựng phễu chuyển đổi (Funnel) tương tác đa chiều.
 
 
 * **Công cụ hỗ trợ:** `Excel` (Xử lý thô), `Jupyter Notebook` 📓
